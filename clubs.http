@@ -1,0 +1,47 @@
+GET http://localhost:3000/api/clubs/
+
+###
+
+POST http://localhost:3000/api/players
+Content-Type: application/json
+
+{
+    "id": 5,
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "nationality": "Norwegian",
+    "position": "Forward",
+    "statistics": {
+        "Overall": 91,
+        "Pace": 89,
+        "Shooting": 93,
+        "Passing": 81,
+        "Dribbling": 88,
+        "Defending": 35,
+        "Physical": 90
+    }
+}
+
+###
+
+POST http://localhost:3000/api/players
+Content-Type: application/json
+
+{}
+
+###
+DELETE http://localhost:3000/api/players/5
+
+###
+PATCH http://localhost:3000/api/players/5
+Content-Type: application/json
+
+{
+        "Overall": 100,
+        "Pace": 100,
+        "Shooting": 93,
+        "Passing": 81,
+        "Dribbling": 88,
+        "Defending": 35,
+        "Physical": 90
+}
